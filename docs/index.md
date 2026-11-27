@@ -1,0 +1,1 @@
+Sou o vinicius, TI, aula de 27/11/2026, técnico em informática na UFSM 
